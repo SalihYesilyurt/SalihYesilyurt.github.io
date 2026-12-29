@@ -5,39 +5,27 @@
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>Prensip Doğrulayıcıları</title>
   <link rel="stylesheet" href="styles.css">
+  <script src="site.js"></script>
 </head>
 <body>
    <canvas id="drawCanvas"></canvas>
-   <div class="top-bar">
-    <div class="left-links">
-      <!-- HTML -->
-      <div class="nav-buttons">
-        <a href="Blog/index.html" class="transparent-btn">Blog</a>
-        <a href="Akış/index.html" class="transparent-btn">Akış</a>
-        <a href="#projects" class="transparent-btn">Projeler</a>
-        <a href="Contact/index.html" class="transparent-btn">İletişim</a>
-      </div>
+  <div class="top-bar">
+    <nav class="nav-buttons" aria-label="Ana menü">
+      <a href="index.html" class="transparent-btn" aria-current="page">Ana Sayfa</a>
+      <a href="Blog/index.html" class="transparent-btn">Blog</a>
+      <a href="Akış/index.html" class="transparent-btn">Akış</a>
+      <a href="Projects/index.html" class="transparent-btn">Projeler</a>
+      <a href="index.html#contact" class="transparent-btn">İletişim</a>
+    </nav>
+    <button id="themeToggle" class="theme-toggle" type="button" aria-label="Temayı değiştir">☀️</button>
+  </div>
 
-      
-    </div>
-   </div>
-
-    
-  <button id="themeToggle" class="theme-toggle">🌙</button>
   <header class="site-header">
     <h1>Erdem Salih Yeşilyurt</h1>
     
   </header>
 
   <main class="container">
-    <!-- Projeler -->
-    <section id="projects">
-      <h2>Projelerim</h2>
-
-      
-
-    </section>
-
     <!-- Mesaj gönderme formu -->
     <section id="contact">
       <h2>Bana Mesaj Gönder</h2>
@@ -65,26 +53,6 @@
 
 <script>
   document.getElementById('year').textContent = new Date().getFullYear();
-</script>
-<script>
-  const toggle = document.getElementById('themeToggle');
-
-  // Kullanıcının daha önceki seçimi varsa onu yükle
-  const savedTheme = localStorage.getItem('theme');
-  if (savedTheme) {
-    document.documentElement.setAttribute('data-theme', savedTheme);
-    toggle.textContent = savedTheme === 'light' ? '🌙' : '☀️';
-  }
-
-  toggle.addEventListener('click', () => {
-    const current = document.documentElement.getAttribute('data-theme');
-    const newTheme = current === 'light' ? 'dark' : 'light';
-
-    document.documentElement.setAttribute('data-theme', newTheme);
-    localStorage.setItem('theme', newTheme);
-
-    toggle.textContent = newTheme === 'light' ? '🌙' : '☀️';
-  });
 </script>
 <script>
 document.getElementById("contactForm").addEventListener("submit", async function(event) {

@@ -2,60 +2,11 @@
 <html lang="tr">
 <head>
   <meta charset="utf-8" />
+  <!-- Mesaj formu ana sayfada; eski bağlantılar oraya yönlensin -->
+  <meta http-equiv="refresh" content="0; url=../index.html#contact">
   <title>İletişim</title>
-  <link rel="stylesheet" href="../styles.css">
 </head>
 <body>
-  <button id="themeToggle" class="theme-toggle">🌙</button>
-<div class="top-bar">
-    <div class="left-links">
-      <!-- HTML -->
-      <div class="nav-buttons">
-        <a href="/index.html" class="transparent-btn">Ana Sayfa</a>
-        
-      </div>
-
-      
-    </div>
-   </div>
-
-
-  <header class="site-header">
-    <h1>İletişim</h1>
-    
-  </header>
-
-  <main class="container">
-
-    <section>
-      
-
-      
-
-      
-
-    </section>
-
-  </main>
-<script>
-  const toggle = document.getElementById('themeToggle');
-
-  const savedTheme = localStorage.getItem('theme');
-  if (savedTheme) {
-    document.documentElement.setAttribute('data-theme', savedTheme);
-    toggle.textContent = savedTheme === 'light' ? '🌙' : '☀️';
-  }
-
-  toggle.addEventListener('click', () => {
-    const current = document.documentElement.getAttribute('data-theme');
-    const newTheme = current === 'light' ? 'dark' : 'light';
-
-    document.documentElement.setAttribute('data-theme', newTheme);
-    localStorage.setItem('theme', newTheme);
-
-    toggle.textContent = newTheme === 'light' ? '🌙' : '☀️';
-  });
-</script>
-
+  <a href="../index.html#contact">Mesaj formuna git</a>
 </body>
 </html>

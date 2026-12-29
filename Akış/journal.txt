@@ -1,0 +1,10 @@
+Akış kayıtları. İlk tarihe kadar olan bu satırlar sitede görünmez.
+
+Her kayıt tek başına duran bir tarih satırıyla başlar, altına düşünce yazılır.
+Saat isteğe bağlı, sıra önemsiz (site en yeniyi üste koyar), #etiket kullanılabilir:
+
+  2026-01-27 14:30
+  Düşünce buraya. Birden çok satır olabilir.
+
+2026-01-27
+Günlük gibi ama tam değil
