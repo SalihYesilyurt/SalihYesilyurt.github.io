@@ -1,25 +1,49 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="tr">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Journal</title>
-
-  <!-- kendi style.css'in varsa -->
-  <link rel="stylesheet" href="style.css">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Akış</title>
+  <link rel="stylesheet" href="../styles.css">
+  <script src="../site.js"></script>
 </head>
 <body>
+  <div class="top-bar">
+    <nav class="nav-buttons" aria-label="Ana menü">
+      <a href="../index.html" class="transparent-btn">Ana Sayfa</a>
+      <a href="../Blog/index.html" class="transparent-btn">Blog</a>
+      <a href="../Akış/index.html" class="transparent-btn" aria-current="page">Akış</a>
+      <a href="../Projects/index.html" class="transparent-btn">Projeler</a>
+      <a href="../index.html#contact" class="transparent-btn">İletişim</a>
+    </nav>
+    <button id="themeToggle" class="theme-toggle" type="button" aria-label="Temayı değiştir">☀️</button>
+  </div>
 
-  <main class="journal-container">
-    <h1>Journal</h1>
+  <header class="site-header">
+    <h1>Akış</h1>
+    <p>Günlük gibi ama tam değil</p>
+  </header>
 
-    <input type="date" id="datePicker" />
+  <main class="container">
 
-    <section id="entry" class="journal-entry">
-      <p class="placeholder">Select a date.</p>
-    </section>
+    <!-- Sadece adres ?yaz ile açılınca görünür -->
+    <form id="composer" class="composer" hidden>
+      <label for="thought">Aklından ne geçiyor?</label>
+      <textarea id="thought" rows="4" required></textarea>
+      <button type="submit">Kopyala ve GitHub'da aç</button>
+      <p id="composerStatus" class="note" role="status">Açılan sayfada kaydı dosyanın sonuna yapıştırıp "Commit changes" de.</p>
+    </form>
+
+    <div class="stream-filter">
+      <label for="datePicker">Güne git</label>
+      <input type="date" id="datePicker">
+      <span id="activeFilter"></span>
+      <a id="clearFilter" href="index.html" hidden>Tümünü göster</a>
+    </div>
+
+    <div id="stream" class="stream"><p class="note">Yükleniyor…</p></div>
+
   </main>
-
   <script src="journal.js"></script>
 </body>
 </html>
